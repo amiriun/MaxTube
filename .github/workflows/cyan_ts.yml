@@ -155,7 +155,7 @@ jobs:
           tag_name: ytp-${{ github.run_number }}
           name: YouTubePlus v${{ github.event.inputs.tweak_version }}_cyan_trollfools (${{ github.run_number }})
           files: ${{ steps.filelist.outputs.files }}
-          draft: true
+          draft: false
 
       - name: Output Release URL
         run: |

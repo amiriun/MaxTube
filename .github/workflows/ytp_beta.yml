@@ -131,7 +131,7 @@ jobs:
           tag_name: ytp-beta-${{ github.run_number }}
           name: YouTubePlus Beta (${{ github.run_number }})
           files: YouTubePlus_Beta.ipa
-          draft: true
+          draft: false
 
       - name: Output Release URL
         run: |
